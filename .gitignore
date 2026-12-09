@@ -36,6 +36,8 @@ concert-scout-work/
 *.tar.gz
 *.tgz
 *.zip
+*.patch
+*.diff
 
 # Секреты
 .env
