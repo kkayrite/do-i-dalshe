@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Мастерская часов — ритм и метр</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" width="960" height="540" aria-label="Игра Мастерская часов"></canvas>
+    <section id="menu" class="panel">
+      <p class="eyebrow">Глава 1 · Ритм. Метр</p>
+      <h1>Мастерская<br>часов</h1>
+      <p>Верните ход музыкальным часам. Бегите к механизму, послушайте ритм и повторите его.</p>
+      <h2>Выберите сложность</h2>
+      <div class="choices">
+        <button data-mode="light"><b>1</b> Лайт <small>вижу и слышу</small></button>
+        <button data-mode="medium"><b>2</b> Медиум <small>слышу и вижу пульс</small></button>
+        <button data-mode="hard"><b>3</b> Хард <small>повторяю на слух</small></button>
+      </div>
+      <p class="hint">Клавиатура: 1–3 выбрать · ← → / A D идти · ↑ / W прыгать · Z повторять ритм<br>Геймпад: крестовина или стик · A прыгать · X повторять</p>
+    </section>
+    <section id="message" class="panel hidden" aria-live="polite"></section>
+  </main>
+  <script src="rhythms.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
